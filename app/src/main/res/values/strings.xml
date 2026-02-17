@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My QM</string>
+    <string name="color1">android:background="#111827"</string>
+    <string name="color2">android:background="#1F2937"</string>
+</resources>

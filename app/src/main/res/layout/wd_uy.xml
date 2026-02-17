@@ -1,0 +1,364 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/color2"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/txhgrzl"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="11dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="11dp"
+            android:background="@drawable/bb"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/wd_section_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="ھېساب ۋە مەخپىيەتلىك تەڭشەكلىرى"
+                android:textColor="@color/white"
+                android:textSize="20.4dp" />
+
+            <LinearLayout
+                android:id="@+id/wd_layout_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="horizontal"
+                android:gravity="center_vertical|end"
+                android:paddingStart="17dp"
+                android:paddingEnd="17dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp">
+
+                <!-- 左侧占位，让右侧内容靠右 -->
+                <!--<View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />-->
+
+                <!-- 黄色V图标（VIP）和文字组合，靠近头像图标 -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginEnd="18dp">
+
+                    <!-- 黄色V图标（VIP）在文字左侧 -->
+                    <ImageView
+                        android:id="@+id/wd_item_vip"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginEnd="6dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitCenter"
+                        android:visibility="gone" />
+
+                    <!-- 文字 -->
+                    <TextView
+                        android:id="@+id/wd_item_avatar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="10dp"
+                        android:minHeight="44dp"
+                        android:gravity="center_vertical"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:text=" سۈرەت ۋە شەخسىي مەلۇمات"
+                        android:textColor="@color/white"
+                        android:textSize="20.4dp" />
+
+                </LinearLayout>
+
+                <!-- 用户头像图标在最右边 -->
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="30dp"
+                    android:maxHeight="30dp"
+                    android:src="@drawable/wd1" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/zhaq"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="11dp"
+                    android:minHeight="44dp"
+                    android:text="&lt;"
+                    android:textColor="#A1BFBFBF"
+                    android:textSize="27.2dp" />
+
+                <TextView
+                    android:id="@+id/wd_item_account_security"
+                    android:layout_width="256dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="ھېساب بىخەتەرلىكى"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="14dp"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="33dp"
+                    android:maxHeight="33dp"
+                    android:src="@drawable/zhaq" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/wd_layout_vip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="11dp"
+                    android:minHeight="44dp"
+                    android:text="&lt;"
+                    android:textColor="#A1BFBFBF"
+                    android:textSize="27.2dp" />
+
+                <TextView
+                    android:id="@+id/wd_item_vip_text"
+                    android:layout_width="256dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:gravity="right"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="VIP ئەزالىق"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="18dp"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="33dp"
+                    android:maxHeight="33dp"
+                    android:src="@drawable/zhaq" />
+
+            </LinearLayout>
+
+            <!-- 家庭协同功能 -->
+            <LinearLayout
+                android:id="@+id/wd_layout_family_sync"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="11dp"
+                    android:minHeight="44dp"
+                    android:text="&lt;"
+                    android:textColor="#A1BFBFBF"
+                    android:textSize="27.2dp" />
+
+                <TextView
+                    android:id="@+id/wd_item_family_sync"
+                    android:layout_width="256dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="ئائىلە بىرلىكتە ئىقتىدارى"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="18dp"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="33dp"
+                    android:maxHeight="33dp"
+                    android:src="@drawable/zhaq" />
+
+            </LinearLayout>
+
+            <!-- 寻找服务人员 -->
+            <LinearLayout
+                android:id="@+id/wd_layout_service_provider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="11dp"
+                    android:minHeight="44dp"
+                    android:text="&lt;"
+                    android:textColor="#A1BFBFBF"
+                    android:textSize="27.2dp" />
+
+                <TextView
+                    android:id="@+id/wd_item_service_provider"
+                    android:layout_width="255dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="خىزمەتچى ئىزدەش"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="18dp"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="33dp"
+                    android:maxHeight="33dp"
+                    android:src="@drawable/zhaq" />
+
+            </LinearLayout>
+
+            <!-- 语音包商店 -->
+            <LinearLayout
+                android:id="@+id/wd_layout_voice_pack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/cc"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="11dp"
+                    android:minHeight="44dp"
+                    android:text="&lt;"
+                    android:textColor="#A1BFBFBF"
+                    android:textSize="27.2dp" />
+
+                <TextView
+                    android:id="@+id/wd_item_voice_pack"
+                    android:layout_width="251dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:minHeight="44dp"
+                    android:singleLine="true"
+                    android:text="ئاۋاز بوغچىسى دۇكىنى"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="18dp"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="33dp"
+                    android:maxHeight="33dp"
+                    android:src="@drawable/zhaq" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

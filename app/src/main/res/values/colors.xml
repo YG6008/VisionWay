@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#448AFF</color>
+    <color name="color1">#1F2937</color>
+    <color name="color2">#111827</color>
+    
+    <!-- 登录界面深色主题颜色 - 逐级变暗 -->
+    <color name="login_bg_outer">#1A1F26</color> <!-- 最外层背景 - 最暗 -->
+    <color name="login_card_bg">#242A33</color> <!-- 登录卡片 - 稍亮 -->
+    <color name="login_input_bg">#313740</color> <!-- 输入框 - 更亮 -->
+    <color name="login_placeholder_text">#A6A7A9</color> <!-- 占位符文字 - 浅灰 -->
+    <color name="login_text_primary">#FFFFFF</color> <!-- 主要文字 - 白色 -->
+    <color name="login_text_secondary">#9A9DA0</color> <!-- 次要文字 - 中灰 -->
+    <color name="login_button_bg">#2877FF</color> <!-- 登录按钮背景 - 蓝色 -->
+    <color name="login_link_blue">#5B9EFF</color> <!-- 注册链接 - 浅蓝 -->
+    <color name="login_divider">#3A3F47</color> <!-- 分割线 -->
+    
+    <!-- 个人资料界面深色主题颜色 - 与账号设置界面一致 -->
+    <color name="profile_bg_outer">#111827</color> <!-- 最外层背景 - 与账号设置一致 -->
+    <color name="profile_card_bg">#1F2937</color> <!-- 卡片背景 - 与账号设置卡片一致 -->
+    <color name="profile_text_primary">#FFFFFF</color> <!-- 主要文字 - 白色 -->
+    <color name="profile_text_secondary">#A6A7A9</color> <!-- 次要文字/图标 - 浅灰色 -->
+    <color name="profile_button_text">#2877FF</color> <!-- 按钮文字 - 蓝色 -->
+    <color name="profile_divider">#3A3F47</color> <!-- 分隔线 - 浅灰色 -->
+    
+    <!-- 账号安全界面背景颜色 -->
+    <color name="account_security_bg">#1D222B</color> <!-- 深蓝灰色背景 - 图一颜色 -->
+
+</resources>

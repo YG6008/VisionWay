@@ -1,0 +1,179 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/bb"
+        android:orientation="vertical"
+        android:radius="68dp">
+
+        <ImageView
+            android:id="@+id/fh"
+            android:padding="12dp"
+            android:layout_width="64dp"
+            android:layout_height="56dp"
+            android:src="@drawable/fh"
+            android:layout_marginTop="6dp" />
+
+        <RelativeLayout
+            android:id="@+id/sh1qb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                android:id="@+id/sh1_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:layout_alignRight="@id/sh1_2"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="70dp"
+                android:layout_marginRight="80dp"
+                android:background="@drawable/ii"
+                android:text="我的语音1"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+
+            <ImageView
+                android:background="@drawable/ii1"
+                android:id="@+id/sh1_2"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/tx"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="8dp"
+                android:layout_marginStart="20dp" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/sh2qb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:id="@+id/sh2_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:layout_alignLeft="@id/sh2_2"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="80dp"
+                android:layout_marginStart="70dp"
+                android:background="@drawable/ii"
+                android:text="我的语音1"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+
+            <ImageView
+                android:background="@drawable/ii1"
+                android:id="@+id/sh2_2"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/tx1"
+                android:layout_alignParentLeft="true"
+                android:layout_marginStart="8dp" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/sh3qb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:id="@+id/sh3_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignRight="@id/sh3_2"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="70dp"
+                android:layout_marginRight="80dp"
+                android:background="@drawable/ii"
+                android:padding="12dp"
+                android:text="我的语音2"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+
+            <ImageView
+                android:id="@+id/sh3_2"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/ii1"
+                android:src="@drawable/tx" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/sh4qb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp">
+
+            <TextView
+                android:id="@+id/sh4_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:layout_alignLeft="@id/sh4_2"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="80dp"
+                android:layout_marginStart="70dp"
+                android:background="@drawable/ii"
+                android:text="我的语音2"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+
+            <ImageView
+                android:background="@drawable/ii1"
+                android:id="@+id/sh4_2"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/tx1"
+                android:layout_alignParentLeft="true"
+                android:layout_marginStart="8dp" />
+        </RelativeLayout>
+
+        <ProgressBar
+            android:layout_marginTop="30dp"
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:visibility="gone" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:background="@drawable/ff"
+                android:id="@+id/azsh"
+                android:layout_marginStart="66dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:text="按住我说话"
+                android:textSize="26dp" />
+        </RelativeLayout>
+
+    </LinearLayout>
+</LinearLayout>

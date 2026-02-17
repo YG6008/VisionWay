@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color2"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="0dp"
+            android:background="@drawable/bb"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <EditText
+                        android:id="@+id/qd"
+                        android:layout_width="305dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10dp"
+                        android:background="@drawable/cc"
+                        android:gravity="center_vertical"
+                        android:hint="Башталгыч чекит"
+                        android:inputType="text"
+                        android:minHeight="71dp"
+                        android:paddingStart="12dp"
+                        android:paddingTop="16dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="16dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="#BEACBBDB"
+                        android:textSize="17.0dp" />
+
+                    <EditText
+                        android:id="@+id/zd"
+                        android:layout_width="305dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10dp"
+                        android:background="@drawable/cc"
+                        android:gravity="center_vertical"
+                        android:hint="Акыркы чекит"
+                        android:inputType="text"
+                        android:minHeight="71dp"
+                        android:paddingStart="12dp"
+                        android:paddingTop="16dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="16dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="#BEACBBDB"
+                        android:textSize="17.0dp" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/btn_swap"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="68dp"
+                    android:background="@drawable/btn_swap_bg"
+                    android:clickable="true"
+                    android:contentDescription="交换起点和终点"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_swap" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/cf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:adjustViewBounds="true"
+            android:maxWidth="188dp"
+            android:maxHeight="188dp"
+            android:src="@drawable/dh" />
+
+        <LinearLayout
+            android:id="@+id/tjlx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bb"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tjlx1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="11dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:text="Сунушталган маршрут"
+                    android:textColor="@color/white"
+                    android:textSize="27.2dp" />
+
+                <ImageView
+                    android:id="@+id/bf1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_toRightOf="@id/tjlx1"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="44dp"
+                    android:maxHeight="32dp"
+                    android:src="@drawable/ld" />
+
+                <TextView
+                    android:id="@+id/ldwz1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_toRightOf="@id/bf1"
+                    android:text="Текст окуу"
+                    android:textColor="#448AFF"
+                    android:textSize="17.0dp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/bxlx1_qb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <TextView
+                    android:id="@+id/bxlx1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:gravity="center_vertical"
+                    android:text="Басуу маршрут 1"
+                    android:textColor="@color/white"
+                    android:textSize="17.0sp" />
+
+                <TextView
+                    android:id="@+id/bxlx1_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text=""
+                    android:textColor="#448AFF"
+                    android:textSize="17.0sp" />
+
+                <TextView
+                    android:id="@+id/bxlx1_lx"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/bxlx1"
+                    android:layout_margin="10dp"
+                    android:text=""
+                    android:textColor="#BEACBBDB"
+                    android:textSize="17.0sp"
+                    android:maxLines="10"
+                    android:ellipsize="end"
+                    android:scrollHorizontally="false" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/bxlx2_qb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <TextView
+                    android:id="@+id/bxlx2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:gravity="center_vertical"
+                    android:text="Басуу маршрут 2"
+                    android:textColor="@color/white"
+                    android:textSize="17.0sp" />
+
+                <TextView
+                    android:id="@+id/bxlx2_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:text=""
+                    android:textColor="#448AFF"
+                    android:textSize="17.0sp" />
+
+                <TextView
+                    android:id="@+id/bxlx2_lx"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/bxlx2"
+                    android:layout_margin="10dp"
+                    android:text=""
+                    android:textColor="#BEACBBDB"
+                    android:textSize="17.0sp"
+                    android:maxLines="10"
+                    android:ellipsize="end"
+                    android:scrollHorizontally="false" />
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lslx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bb"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/lslx1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="11dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:text="Тарыхы"
+                    android:textColor="@color/white"
+                    android:textSize="27.2dp" />
+
+                <ImageView
+                    android:id="@+id/lslx2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_toRightOf="@id/lslx1"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="44dp"
+                    android:maxHeight="32dp"
+                    android:src="@drawable/ld" />
+
+                <TextView
+                    android:id="@+id/lslx3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_toRightOf="@id/lslx2"
+                    android:text="Текст окуу"
+                    android:textColor="#448AFF"
+                    android:textSize="17.0dp" />
+
+                <TextView
+                    android:id="@+id/lslx_manage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginEnd="0dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Басқаруу"
+                    android:textColor="#448AFF"
+                    android:textSize="17.0dp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/lslx_item1_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:adjustViewBounds="true"
+                        android:maxWidth="44dp"
+                        android:maxHeight="44dp"
+                        android:src="@drawable/lslx" />
+
+                    <TextView
+                        android:id="@+id/lslx_item1_start"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Үй"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/lslx_item1_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text=" → "
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/lslx_item1_end"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Дүкөн"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/lslx_item1_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Өчүрүү"
+                    android:textColor="#FF4444"
+                    android:textSize="15.3dp"
+                    android:visibility="gone" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/lslx_item2_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:adjustViewBounds="true"
+                        android:maxWidth="44dp"
+                        android:maxHeight="44dp"
+                        android:src="@drawable/lslx" />
+
+                    <TextView
+                        android:id="@+id/lslx_item2_start"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Багча"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/lslx_item2_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text=" → "
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/lslx_item2_end"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Оорукана"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/lslx_item2_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Өчүрүү"
+                    android:textColor="#FF4444"
+                    android:textSize="15.3dp"
+                    android:visibility="gone" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <!-- 收藏路线部分 -->
+        <LinearLayout
+            android:id="@+id/sclx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bb"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/sclx1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="11dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:text="Сақталған"
+                    android:textColor="@color/white"
+                    android:textSize="27.2dp" />
+
+                <ImageView
+                    android:id="@+id/sclx2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="44dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_toRightOf="@id/sclx1"
+                    android:adjustViewBounds="true"
+                    android:maxWidth="44dp"
+                    android:maxHeight="32dp"
+                    android:src="@drawable/ld" />
+
+                <TextView
+                    android:id="@+id/sclx3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_toRightOf="@id/sclx2"
+                    android:text="Оқу"
+                    android:textColor="#448AFF"
+                    android:textSize="17.0dp" />
+
+                <TextView
+                    android:id="@+id/sclx_manage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginEnd="0dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Басқаруу"
+                    android:textColor="#448AFF"
+                    android:textSize="17.0dp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/sclx_item1_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:adjustViewBounds="true"
+                        android:maxWidth="44dp"
+                        android:maxHeight="44dp"
+                        android:src="@drawable/lslx" />
+
+                    <TextView
+                        android:id="@+id/sclx_item1_start"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Компания"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/sclx_item1_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text=" → "
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/sclx_item1_end"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Үй"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/sclx_item1_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Өчүрүү"
+                    android:textColor="#FF4444"
+                    android:textSize="15.3dp"
+                    android:visibility="gone" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/sclx_item2_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/cc">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:adjustViewBounds="true"
+                        android:maxWidth="44dp"
+                        android:maxHeight="44dp"
+                        android:src="@drawable/lslx" />
+
+                    <TextView
+                        android:id="@+id/sclx_item2_start"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Мектеп"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/sclx_item2_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text=" → "
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+
+                    <TextView
+                        android:id="@+id/sclx_item2_end"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="17dp"
+                        android:text="Китепкана"
+                        android:textColor="#BEACBBDB"
+                        android:textSize="17.0sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/sclx_item2_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="Өчүрүү"
+                    android:textColor="#FF4444"
+                    android:textSize="15.3dp"
+                    android:visibility="gone" />
+            </RelativeLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CALL_PHONE"
+        tools:ignore="PermissionImpliesUnsupportedChromeOsHardware" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- 屏幕适配配置 - 兼容小米13 Ultra等高分辨率屏幕 -->
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true"
+        android:resizeable="true" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ico"
+        android:label="视途"
+        android:roundIcon="@drawable/ico"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyQM"
+        tools:targetApi="31">
+
+        <!-- 登录界面 - 启动Activity -->
+        <activity android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MyQM">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- 主界面 -->
+        <activity android:name=".Main"
+            android:exported="false">
+        </activity>
+        
+        <!-- 启动页 -->
+        <activity android:name=".Kpdh"
+            android:exported="false">
+        </activity>
+        
+        <!-- 个人资料界面 -->
+        <activity android:name=".UserProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+        
+        <!-- 账号安全界面 -->
+        <activity android:name=".AccountSecurityActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+        
+        <!-- VIP会员界面 -->
+        <activity android:name=".VipMemberActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+        
+        <!-- 家庭协同界面 -->
+        <activity android:name=".FamilySyncActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+        
+        <!-- 寻找服务人员界面 -->
+        <activity android:name=".ServiceProviderActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+        
+        <!-- AI语音对话界面 -->
+        <activity android:name=".AiChatActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyQM">
+        </activity>
+    </application>
+
+</manifest>

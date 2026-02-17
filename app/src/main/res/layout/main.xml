@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#111827"
+    android:fitsSystemWindows="true">
+
+    <!-- 主内容区域 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:background="#1F2937"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:id="@+id/dw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxWidth="34dp"
+                android:maxHeight="34dp"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/dw"
+                android:adjustViewBounds="true" />
+
+
+            <TextView
+                android:id="@+id/cshdw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="尚未获取您的位置"
+                android:textColor="#fff"
+                android:textSize="24sp"
+                android:layout_marginStart="8dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+        </LinearLayout>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/dbdhl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="@color/color1"
+            app:menu="@menu/mmenu" />
+    </LinearLayout>
+
+    <!-- 遮罩层和取消按钮 -->
+    <RelativeLayout
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:background="@drawable/jj"
+            android:padding="44dp"
+            android:id="@+id/textView"
+            android:layout_width="333dp"
+            android:layout_height="333dp"
+            android:layout_centerInParent="true"
+            android:text="SOS"
+            android:textColor="#A21E1E"
+            android:gravity="center"
+            android:textSize="88sp" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="18dp"
+            android:text="取消"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/cc"
+            android:padding="9dp"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <!-- 全局浮动紧急按钮：始终置顶显示 -->
+    <Button
+        android:id="@+id/floatEmergencyButton"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:minWidth="80dp"
+        android:minHeight="40dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/aa"
+        android:text="紧急"
+        android:textSize="18sp"
+        android:textColor="#D9FFFFFF"
+        android:elevation="100dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"/>
+</FrameLayout>

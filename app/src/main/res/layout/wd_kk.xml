@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/color2">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/color2" android:orientation="vertical">
+
+
+        <LinearLayout android:id="@+id/txhgrzl" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:layout_marginTop="25dp" android:layout_marginStart="11dp" android:layout_marginEnd="11dp" android:padding="8dp" android:background="@drawable/bb">
+
+            <TextView android:id="@+id/wd_section_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="10dp" android:text="Есеп және құпиялылық баптаулары" android:textColor="@color/white" android:textSize="20.4dp" android:ellipsize="end" android:maxLines="2" />
+
+            <LinearLayout android:id="@+id/wd_layout_avatar" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp" android:clickable="true" android:focusable="true">
+
+                <ImageView android:layout_margin="17dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="30dp" android:maxHeight="30dp" android:src="@drawable/wd1" android:adjustViewBounds="true" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginRight="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:minHeight="44dp">
+
+                    <TextView
+                        android:id="@+id/wd_item_avatar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/white"
+                        android:textSize="20.4dp"
+                        android:text="Аватар және жеке мәліметтер"
+                        android:ellipsize="end"
+                        android:maxLines="2" />
+
+                    <ImageView
+                        android:id="@+id/wd_item_vip"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginStart="6dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitCenter"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/zhaq" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp">
+
+                <ImageView android:layout_margin="14dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="33dp" android:maxHeight="33dp" android:src="@drawable/zhaq" android:adjustViewBounds="true" />
+
+                <TextView
+                    android:id="@+id/wd_item_account_security"
+                    android:layout_width="256dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="Есеп қауіпсіздігі"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+                <View android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginTop="11dp" android:layout_marginEnd="10dp" android:text=">" android:textColor="#A1BFBFBF" android:textSize="27.2dp" />
+
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/wd_layout_vip" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp" android:clickable="true" android:focusable="true">
+
+                <ImageView android:layout_margin="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="33dp" android:maxHeight="33dp" android:src="@drawable/zhaq" android:adjustViewBounds="true" />
+
+                <TextView
+                    android:id="@+id/wd_item_vip"
+                    android:layout_width="245dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="VIP мүшелігі"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+                <View android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginTop="11dp" android:layout_marginEnd="10dp" android:text=">" android:textColor="#A1BFBFBF" android:textSize="27.2dp" />
+
+            </LinearLayout>
+
+            <!-- 家庭协同功能 -->
+            <LinearLayout android:id="@+id/wd_layout_family_sync" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp" android:clickable="true" android:focusable="true">
+
+                <ImageView android:layout_margin="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="33dp" android:maxHeight="33dp" android:src="@drawable/zhaq" android:adjustViewBounds="true" />
+
+                <TextView
+                    android:id="@+id/wd_item_family_sync"
+                    android:layout_width="245dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="Отбасының басын қосу"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+                <View android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginTop="11dp" android:layout_marginEnd="10dp" android:text=">" android:textColor="#A1BFBFBF" android:textSize="27.2dp" />
+
+            </LinearLayout>
+
+            <!-- 寻找服务人员 -->
+            <LinearLayout android:id="@+id/wd_layout_service_provider" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp" android:clickable="true" android:focusable="true">
+
+                <ImageView android:layout_margin="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="33dp" android:maxHeight="33dp" android:src="@drawable/zhaq" android:adjustViewBounds="true" />
+
+                <TextView
+                    android:id="@+id/wd_item_service_provider"
+                    android:layout_width="251dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:minHeight="44dp"
+                    android:text="Қызметкер іздеу"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+                <View android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginTop="11dp" android:layout_marginEnd="10dp" android:text=">" android:textColor="#A1BFBFBF" android:textSize="27.2dp" />
+
+            </LinearLayout>
+
+            <!-- 语音包商店 -->
+            <LinearLayout android:id="@+id/wd_layout_voice_pack" android:background="@drawable/cc" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="15dp" android:clickable="true" android:focusable="true">
+
+                <ImageView android:layout_margin="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="33dp" android:maxHeight="33dp" android:src="@drawable/zhaq" android:adjustViewBounds="true" />
+
+                <TextView
+                    android:id="@+id/wd_item_voice_pack"
+                    android:layout_width="259dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:minHeight="44dp"
+                    android:singleLine="true"
+                    android:text="Дауыс пакеті дүкені"
+                    android:textColor="@color/white"
+                    android:textSize="20.4dp" />
+                <View android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginTop="11dp" android:layout_marginEnd="10dp" android:text=">" android:textColor="#A1BFBFBF" android:textSize="27.2dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
